@@ -27,7 +27,7 @@ All text, jobs, projects, skills and image links are in `src/data/resume.ts`.
 3. On GitHub, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
 4. Open the **Actions** tab. The "Deploy to GitHub Pages" workflow builds and publishes the site in about a minute. After that, every push to `main` redeploys.
 
-The site will be at `https://<username>.github.io/` or `https://<username>.github.io/<repo>/`.
+The site is live at **https://srivenkatasatyaakhilmalladi.github.io/**
 
 ### Optional: custom domain
 Add a `public/CNAME` file that contains your domain (e.g. `akhilmalladi.dev`), set the domain under Settings → Pages, and add a CNAME DNS record that points to `<username>.github.io`.
