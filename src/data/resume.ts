@@ -196,6 +196,10 @@ const dev = (path: string) => `https://cdn.jsdelivr.net/gh/devicons/devicon@v2.1
 export const marquee = [
   { name: 'Python', icon: dev('python/python-original.svg') },
   { name: 'React', icon: dev('react/react-original.svg') },
+  { name: 'Java', icon: dev('java/java-original.svg') },
+  { name: 'C++', icon: dev('cplusplus/cplusplus-original.svg') },
+  { name: 'C', icon: dev('c/c-original.svg') },
+  { name: 'JavaScript', icon: dev('javascript/javascript-original.svg') },
   { name: 'TypeScript', icon: dev('typescript/typescript-original.svg') },
   { name: 'FastAPI', icon: dev('fastapi/fastapi-original.svg') },
   { name: 'Flask', icon: dev('flask/flask-original.svg'), invert: true },
@@ -211,6 +215,8 @@ export const marquee = [
   { name: 'Redis', icon: dev('redis/redis-original.svg') },
   { name: 'AWS', icon: dev('amazonwebservices/amazonwebservices-plain-wordmark.svg'), invert: true },
   { name: 'Azure', icon: dev('azure/azure-original.svg') },
+  { name: 'Azure DevOps', icon: dev('azuredevops/azuredevops-original.svg') },
+  { name: 'Bash', icon: dev('bash/bash-original.svg'), invert: true },
   { name: 'Docker', icon: dev('docker/docker-original.svg') },
   { name: 'Kafka', icon: dev('apachekafka/apachekafka-original.svg'), invert: true },
   { name: 'Spark', icon: dev('apachespark/apachespark-original.svg') },
@@ -222,28 +228,54 @@ export const marquee = [
 
 export const skillGroups = [
   {
+    name: 'Languages',
+    icon: 'code',
+    items: ['Python', 'Java', 'C', 'C++', 'JavaScript (ES6+)', 'TypeScript', 'SQL', 'Bash / Shell', 'HTML5 / CSS3'],
+  },
+  {
     name: 'Frontend',
-    items: ['React (hooks, Context, custom hooks)', 'Redux / Redux Toolkit', 'React Router', 'TypeScript', 'JavaScript ES6+', 'AngularJS', 'Tailwind CSS', 'Material-UI', 'Vite', 'Webpack'],
+    icon: 'layout',
+    items: ['React (hooks, Context, custom hooks)', 'Redux / Redux Toolkit', 'React Router', 'AngularJS', 'Tailwind CSS', 'Material-UI', 'Axios', 'Vite', 'Webpack', 'Responsive design'],
   },
   {
     name: 'Backend',
-    items: ['FastAPI', 'Flask', 'Django REST', 'Node.js / Express', 'REST & GraphQL', 'async/await', 'OpenAPI', 'JWT & OAuth2', 'SAML SSO', 'WebSockets', 'Microservices'],
+    icon: 'server',
+    items: ['FastAPI', 'Flask', 'Django REST', 'Node.js / Express', 'REST & GraphQL', 'async/await', 'OpenAPI / Swagger', 'JWT & OAuth2', 'SAML SSO', 'WebSockets', 'Microservices'],
   },
   {
-    name: 'Cloud',
-    items: ['AWS EC2 · S3 · Lambda', 'RDS · API Gateway', 'CloudFront · Cognito', 'ECS / Fargate', 'SQS / SNS', 'SageMaker', 'Azure Data Factory', 'Databricks · Synapse'],
+    name: 'AWS',
+    icon: 'cloud',
+    items: ['EC2', 'S3', 'Lambda', 'API Gateway', 'RDS (PostgreSQL / MySQL)', 'DynamoDB', 'CloudFront', 'Route 53', 'Cognito', 'IAM', 'ECS / Fargate', 'SQS / SNS', 'Step Functions', 'EventBridge', 'CloudWatch', 'SageMaker', 'Bedrock'],
+  },
+  {
+    name: 'Azure',
+    icon: 'cloudcog',
+    items: ['Azure SQL', 'Data Factory', 'Databricks', 'Synapse Analytics', 'Azure Functions', 'App Service', 'Blob Storage', 'Key Vault', 'Azure DevOps Pipelines', 'Azure OpenAI', 'Azure AI Search', 'Entra ID'],
   },
   {
     name: 'Data',
-    items: ['PostgreSQL', 'Oracle', 'Azure SQL', 'DB2', 'MySQL', 'MongoDB', 'DynamoDB', 'Redis', 'SQLAlchemy · Alembic', 'PySpark · Kafka · Airflow', 'pandas · NumPy'],
+    icon: 'database',
+    items: ['PostgreSQL', 'Oracle', 'DB2', 'MySQL', 'MongoDB', 'Redis', 'SQLAlchemy · Alembic', 'Apache Spark · PySpark', 'Kafka', 'Airflow', 'pandas · NumPy', 'Tableau · Power BI'],
   },
   {
-    name: 'AI / GenAI',
-    items: ['AI coding agents', 'MCP servers', 'RAG pipelines', 'LangChain', 'FAISS', 'AWS Bedrock', 'MLflow', 'scikit-learn'],
+    name: 'GenAI & LLMs',
+    icon: 'sparkles',
+    items: ['RAG pipelines', 'Prompt engineering', 'Embeddings', 'FAISS', 'Vector databases', 'LLM evaluation & guardrails', 'AWS Bedrock', 'Azure OpenAI', 'OpenAI API', 'Anthropic Claude API', 'Hugging Face', 'MLflow', 'scikit-learn'],
+  },
+  {
+    name: 'Agentic AI',
+    icon: 'bot',
+    items: ['AI coding agents', 'MCP servers', 'LangChain', 'LangGraph', 'CrewAI', 'LlamaIndex', 'AutoGen', 'Tool / function calling', 'Multi-agent orchestration', 'Agent evals'],
+  },
+  {
+    name: 'AI Dev Tools',
+    icon: 'wand',
+    items: ['Kiro', 'GitHub Copilot', 'Claude Code', 'Cursor', 'Amazon Q Developer', 'ChatGPT'],
   },
   {
     name: 'Quality & DevOps',
-    items: ['pytest', 'Jest', 'React Testing Library', 'Cypress', 'vitest', 'ruff · ESLint', 'GitLab SAST', 'GitHub Actions', 'Jenkins', 'Docker', 'Linux'],
+    icon: 'shield',
+    items: ['pytest', 'Jest', 'React Testing Library', 'Cypress', 'vitest', 'Load testing', 'ruff · ESLint', 'GitLab SAST', 'GitHub Actions', 'GitLab CI', 'Jenkins', 'Docker', 'Linux', 'Git'],
   },
 ]
 
