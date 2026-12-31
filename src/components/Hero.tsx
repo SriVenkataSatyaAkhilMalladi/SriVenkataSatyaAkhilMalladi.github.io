@@ -33,7 +33,7 @@ function useTypewriter(words: string[]) {
 function Avatar() {
   const [failed, setFailed] = useState(false)
   return (
-    <div className="relative h-24 w-24 shrink-0 rounded-2xl bg-gradient-to-br from-cyan-400 via-violet-500 to-fuchsia-500 p-[2px]">
+    <div className="relative h-28 w-28 shrink-0 rounded-2xl bg-gradient-to-br from-cyan-400 via-violet-500 to-fuchsia-500 p-[2px]">
       {failed ? (
         <div className="grid h-full w-full place-items-center rounded-[14px] bg-zinc-950 font-display text-3xl font-bold">
           <span className="text-gradient">{profile.initials}</span>
@@ -48,14 +48,6 @@ function Avatar() {
   )
 }
 
-const code = [
-  [{ c: 'text-fuchsia-300', t: '@app' }, { c: 'text-zinc-300', t: '.post(' }, { c: 'text-emerald-300', t: '"/tickets/{id}/fix"' }, { c: 'text-zinc-300', t: ')' }],
-  [{ c: 'text-violet-300', t: 'async def ' }, { c: 'text-cyan-300', t: 'fix_ticket' }, { c: 'text-zinc-300', t: '(id: ' }, { c: 'text-amber-200', t: 'str' }, { c: 'text-zinc-300', t: '):' }],
-  [{ c: 'text-zinc-300', t: '    plan = ' }, { c: 'text-violet-300', t: 'await ' }, { c: 'text-zinc-300', t: 'agent.' }, { c: 'text-cyan-300', t: 'read' }, { c: 'text-zinc-300', t: '(id, rag=' }, { c: 'text-amber-200', t: 'True' }, { c: 'text-zinc-300', t: ')' }],
-  [{ c: 'text-zinc-300', t: '    patch = ' }, { c: 'text-violet-300', t: 'await ' }, { c: 'text-zinc-300', t: 'plan.' }, { c: 'text-cyan-300', t: 'apply' }, { c: 'text-zinc-300', t: '()' }],
-  [{ c: 'text-violet-300', t: '    assert ' }, { c: 'text-zinc-300', t: 'patch.' }, { c: 'text-cyan-300', t: 'passes' }, { c: 'text-zinc-300', t: '(' }, { c: 'text-emerald-300', t: '"ruff"' }, { c: 'text-zinc-300', t: ', ' }, { c: 'text-emerald-300', t: '"pytest"' }, { c: 'text-zinc-300', t: ')' }],
-  [{ c: 'text-violet-300', t: '    return await ' }, { c: 'text-zinc-300', t: 'gitlab.' }, { c: 'text-cyan-300', t: 'open_mr' }, { c: 'text-zinc-300', t: '(patch)' }],
-]
 
 export default function Hero() {
   const role = useTypewriter(profile.roles)
@@ -125,7 +117,7 @@ export default function Hero() {
           <div className="flex items-center gap-4 border-b border-white/5 p-6">
             <Avatar />
             <div>
-              <p className="font-display text-xl font-semibold text-white">{profile.shortName}</p>
+              <p className="font-display text-2xl font-semibold text-white">{profile.shortName}</p>
               <p className="text-sm text-zinc-400">{profile.title}</p>
               <p className="mt-1.5 flex items-center gap-1 text-xs text-zinc-500">
                 <MapPin size={12} /> {profile.location} · Open to opportunities
@@ -133,24 +125,6 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="bg-black/30">
-            <div className="flex items-center gap-2 px-5 pt-4">
-              <span className="h-3 w-3 rounded-full bg-red-400/80" />
-              <span className="h-3 w-3 rounded-full bg-amber-300/80" />
-              <span className="h-3 w-3 rounded-full bg-emerald-400/80" />
-              <span className="ml-3 font-mono text-xs text-zinc-500">agent/main.py</span>
-            </div>
-            <pre className="overflow-x-auto px-5 py-5 font-mono text-[12.5px] leading-6">
-              {code.map((line, li) => (
-                <motion.div key={li} initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.8 + li * 0.12 }}>
-                  <span className="mr-4 select-none text-zinc-700">{li + 1}</span>
-                  {line.map((tok, ti) => (
-                    <span key={ti} className={tok.c}>{tok.t}</span>
-                  ))}
-                </motion.div>
-              ))}
-            </pre>
-          </div>
 
           <div className="grid grid-cols-3 divide-x divide-white/5 border-t border-white/5 text-center">
             {[
@@ -169,18 +143,10 @@ export default function Hero() {
         <motion.div
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-          className="glass absolute -bottom-20 left-6 hidden rounded-2xl px-4 py-3 sm:block"
+          className="glass absolute -right-4 -top-10 hidden rounded-2xl px-4 py-3 sm:block"
         >
           <p className="font-mono text-[11px] text-zinc-500">uptime</p>
           <p className="font-display text-2xl font-bold text-gradient">99.9%</p>
-        </motion.div>
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-          className="glass absolute -right-4 -top-6 hidden rounded-2xl px-4 py-3 sm:block"
-        >
-          <p className="font-mono text-[11px] text-zinc-500">✓ MR opened</p>
-          <p className="text-xs text-emerald-300">ruff · pytest passed</p>
         </motion.div>
       </motion.div>
     </section>

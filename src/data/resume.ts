@@ -6,7 +6,7 @@ const unsplash = (id: string, w = 1200) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`
 
 export const profile = {
-  name: 'Sri Venkata Satya Akhil Malladi',
+  name: 'Akhil Malladi',
   shortName: 'Akhil Malladi',
   initials: 'AM',
   title: 'Python Full-Stack Engineer',
