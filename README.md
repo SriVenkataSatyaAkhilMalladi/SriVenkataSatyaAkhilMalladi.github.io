@@ -1,4 +1,4 @@
-# akhil malladi · portfolio
+# Akhil malladi · portfolio
 
 My personal site, live at **https://srivenkatasatyaakhilmalladi.github.io/**
 
